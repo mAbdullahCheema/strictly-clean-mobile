@@ -1,0 +1,6 @@
+{
+  "name": "Strictly Clean Mobile Detail",
+  "description": "Premium responsive mobile car detailing website for Strictly Clean Mobile Detail in San Antonio, TX, featuring interactive pricing, scheduling, and before-after transformations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
